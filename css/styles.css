@@ -1,0 +1,88 @@
+/* Criando variáveis em CSS */
+:root {
+    --color-green: hsl(96, 58%, 68%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-grey-700: hsl(101, 17%, 18%);
+    --color-grey-800: hsl(102, 23%, 28%);
+    --color-grey-900: hsl(108, 60%, 77%);
+    --spacing-10: 10px;
+    --spacing-20: 20px;
+}
+
+/* Reset CSS - zeramos alguns padrões do navegador - USEMMMMMM  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--color-grey-900);
+}
+
+ol, ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-white);
+}
+
+.container {
+    background-color: var(--color-grey-800);
+    color: var(--color-white);
+    text-align: center;
+    width: 300px;
+    /* align-content: center; */
+    border-radius: 10px;
+    padding: var(--spacing-20); 
+    margin: 20px auto;
+}
+
+.container img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--color-white);
+    transition: 1s;
+}
+
+
+.container h1 {
+    font-size: 30px;
+    font-weight: 400;
+    margin-block: var(--spacing-10);
+    line-height: 0.5;
+}
+
+.container h2 {
+    font-size: 20px;
+    font-weight: 200;
+    color: var(--color-green);
+    margin-bottom: var(--spacing-20);
+}
+
+.container p {
+    font-weight: 200;
+    margin-bottom: var(--spacing-20);
+    margin-block-end: var(--spacing-20);
+}
+
+
+.social a {
+    background-color: var(--color-grey-700);
+    margin-block: var(--spacing-10);
+    padding: var(--spacing-10);
+    border-radius: var(--spacing-10);
+    display: block;
+    transition: .7s;
+}
+
+.social a:hover {
+    background-color: var(--color-green);
+    color: var(--color-grey-900);
+    letter-spacing: 1px;
+}
